@@ -1,0 +1,131 @@
+* {
+  font-family: arial;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: rgb(168, 167, 167);
+}
+
+.container {
+  background-color: aliceblue;
+  padding: 2rem;
+  border-radius: 1rem;
+  min-height: 45vh;
+  width: 40vh;
+}
+
+form {
+  margin: 2rem 0 2rem 0;
+}
+
+form input,
+select,
+.btn-get {
+  width: 100%;
+  font-weight: bolder;
+}
+
+form p,
+input,
+select,
+.btn-get,
+.msg {
+  font-weight: bolder;
+}
+
+h2,
+p,
+.msg {
+  text-align: center;
+  margin: 4px;
+}
+
+h2 {
+  border: none;
+  font-weight: 800;
+}
+
+input {
+  border: none;
+  background-color: #afecad;
+  border-radius: 0.7rem;
+  padding: 4px;
+  height: 3rem;
+  font-size: 1.6rem;
+  outline: none;
+  text-align: center;
+}
+
+select {
+  border: none;
+  background-color: bisque;
+  border-radius: 0.3rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.btn-get {
+  border: none;
+  background-color: rgb(145, 39, 122);
+  height: 3rem;
+  border-radius: 0.7rem;
+  padding: 3px;
+  color: black;
+  font-weight: 800;
+  font-size: 1.3rem;
+  text-align: center;
+  color: aliceblue;
+}
+
+i .flipArrow {
+  display: flex;
+  align-items: center;
+
+  font-size: larger;
+  text-align: center;
+}
+
+i {
+  margin: 20px 20px 14.5px 76.5px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.btn-get,
+select,
+i,
+.amount:hover {
+  cursor: pointer;
+}
+
+.msg {
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+.dropdown {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: center;
+}
+
+.select-container {
+  display: flex;
+  justify-content: center;
+  background-color: bisque;
+  padding: 0.5rem 1.1rem 0.5rem 1.1rem;
+  border-radius: 1rem;
+}
